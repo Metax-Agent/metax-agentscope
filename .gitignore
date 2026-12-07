@@ -1,0 +1,15 @@
+node_modules
+dist
+dist-ssr
+backend/target
+backend/.idea
+backend/*.iml
+*.local
+.env
+*.tsbuildinfo
+.DS_Store
+.vscode/*
+!.vscode/extensions.json
+preview*.png
+backend/target/test-run*.log
+backend/target/market-test.log
